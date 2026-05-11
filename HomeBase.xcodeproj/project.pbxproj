@@ -1,0 +1,668 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF000000000000000000001A /* HomeBaseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000001A /* HomeBaseApp.swift */; };
+		BF000000000000000000002A /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000002A /* Enums.swift */; };
+		BF000000000000000000003A /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000003A /* UserProfile.swift */; };
+		BF000000000000000000004A /* TaskDefinition.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000004A /* TaskDefinition.swift */; };
+		BF000000000000000000005A /* TaskCompletion.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000005A /* TaskCompletion.swift */; };
+		BF000000000000000000006A /* HouseholdMember.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000006A /* HouseholdMember.swift */; };
+		BF000000000000000000007A /* TaskLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000007A /* TaskLibrary.swift */; };
+		BF000000000000000000008A /* TaskFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000008A /* TaskFilter.swift */; };
+		BF000000000000000000009A /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000009A /* SeedData.swift */; };
+		BF00000000000000000000AA /* SubscriptionStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000000AA /* SubscriptionStatus.swift */; };
+		BF00000000000000000000BA /* SubscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000000BA /* SubscriptionService.swift */; };
+		BF00000000000000000000CA /* TaskScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000000CA /* TaskScheduler.swift */; };
+		BF00000000000000000000DA /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000000DA /* NotificationService.swift */; };
+		BF00000000000000000000EA /* CloudKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000000EA /* CloudKitService.swift */; };
+		BF00000000000000000000FA /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000000FA /* EmptyStateView.swift */; };
+		BF000000000000000000010A /* SeasonBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000010A /* SeasonBannerView.swift */; };
+		BF000000000000000000011A /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000011A /* MainTabView.swift */; };
+		BF000000000000000000012A /* OnboardingContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000012A /* OnboardingContainerView.swift */; };
+		BF000000000000000000013A /* HomeTypeStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000013A /* HomeTypeStepView.swift */; };
+		BF000000000000000000014A /* OwnershipStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000014A /* OwnershipStepView.swift */; };
+		BF000000000000000000015A /* YardStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000015A /* YardStepView.swift */; };
+		BF000000000000000000016A /* PetsStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000016A /* PetsStepView.swift */; };
+		BF000000000000000000017A /* FeaturesStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000017A /* FeaturesStepView.swift */; };
+		BF000000000000000000018A /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000018A /* DashboardView.swift */; };
+		BF000000000000000000019A /* TaskCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000019A /* TaskCardView.swift */; };
+		BF00000000000000000001AA /* UpcomingTasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000001AA /* UpcomingTasksView.swift */; };
+		BF00000000000000000001BA /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000001BA /* TaskListView.swift */; };
+		BF00000000000000000001CA /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000001CA /* TaskDetailView.swift */; };
+		BF00000000000000000001DA /* TaskHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000001DA /* TaskHistoryView.swift */; };
+		BF00000000000000000001EA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000001EA /* SettingsView.swift */; };
+		BF00000000000000000001FA /* HomeProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR00000000000000000001FA /* HomeProfileView.swift */; };
+		BF000000000000000000020A /* FamilyShareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000020A /* FamilyShareView.swift */; };
+		BF000000000000000000021A /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000021A /* PaywallView.swift */; };
+		BF000000000000000000022A /* SubscriptionBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000022A /* SubscriptionBadgeView.swift */; };
+		BF000000000000000000023A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000023A /* Assets.xcassets */; };
+		BF000000000000000000024A /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000024A /* Products.storekit */; };
+		BF000000000000000000025A /* TaskSchedulerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000025A /* TaskSchedulerTests.swift */; };
+		BF000000000000000000026A /* TaskLibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000026A /* TaskLibraryTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FR000000000000000000001A /* HomeBaseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeBaseApp.swift; sourceTree = "<group>"; };
+		FR000000000000000000002A /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		FR000000000000000000003A /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		FR000000000000000000004A /* TaskDefinition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDefinition.swift; sourceTree = "<group>"; };
+		FR000000000000000000005A /* TaskCompletion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskCompletion.swift; sourceTree = "<group>"; };
+		FR000000000000000000006A /* HouseholdMember.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseholdMember.swift; sourceTree = "<group>"; };
+		FR000000000000000000007A /* TaskLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskLibrary.swift; sourceTree = "<group>"; };
+		FR000000000000000000008A /* TaskFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFilter.swift; sourceTree = "<group>"; };
+		FR000000000000000000009A /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedData.swift; sourceTree = "<group>"; };
+		FR00000000000000000000AA /* SubscriptionStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionStatus.swift; sourceTree = "<group>"; };
+		FR00000000000000000000BA /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionService.swift; sourceTree = "<group>"; };
+		FR00000000000000000000CA /* TaskScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskScheduler.swift; sourceTree = "<group>"; };
+		FR00000000000000000000DA /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		FR00000000000000000000EA /* CloudKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKitService.swift; sourceTree = "<group>"; };
+		FR00000000000000000000FA /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		FR000000000000000000010A /* SeasonBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeasonBannerView.swift; sourceTree = "<group>"; };
+		FR000000000000000000011A /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		FR000000000000000000012A /* OnboardingContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingContainerView.swift; sourceTree = "<group>"; };
+		FR000000000000000000013A /* HomeTypeStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTypeStepView.swift; sourceTree = "<group>"; };
+		FR000000000000000000014A /* OwnershipStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OwnershipStepView.swift; sourceTree = "<group>"; };
+		FR000000000000000000015A /* YardStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YardStepView.swift; sourceTree = "<group>"; };
+		FR000000000000000000016A /* PetsStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsStepView.swift; sourceTree = "<group>"; };
+		FR000000000000000000017A /* FeaturesStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeaturesStepView.swift; sourceTree = "<group>"; };
+		FR000000000000000000018A /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		FR000000000000000000019A /* TaskCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskCardView.swift; sourceTree = "<group>"; };
+		FR00000000000000000001AA /* UpcomingTasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpcomingTasksView.swift; sourceTree = "<group>"; };
+		FR00000000000000000001BA /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
+		FR00000000000000000001CA /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
+		FR00000000000000000001DA /* TaskHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskHistoryView.swift; sourceTree = "<group>"; };
+		FR00000000000000000001EA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FR00000000000000000001FA /* HomeProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeProfileView.swift; sourceTree = "<group>"; };
+		FR000000000000000000020A /* FamilyShareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FamilyShareView.swift; sourceTree = "<group>"; };
+		FR000000000000000000021A /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		FR000000000000000000022A /* SubscriptionBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionBadgeView.swift; sourceTree = "<group>"; };
+		FR000000000000000000023A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FR000000000000000000024A /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
+		FR000000000000000000025A /* TaskSchedulerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskSchedulerTests.swift; sourceTree = "<group>"; };
+		FR000000000000000000026A /* TaskLibraryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskLibraryTests.swift; sourceTree = "<group>"; };
+		FR000000000000000000027A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FR000000000000000000028A /* HomeBase.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HomeBase.entitlements; sourceTree = "<group>"; };
+		FR000000000000000000029A /* HomeBase.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HomeBase.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FR00000000000000000002AA /* HomeBaseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HomeBaseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE000000000000000000001A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE000000000000000000002A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CC000000000000000000001A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000029A /* HomeBase.app */,
+				FR00000000000000000002AA /* HomeBaseTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CC000000000000000000002A /* HomeBase */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000001A /* HomeBaseApp.swift */,
+				FR000000000000000000027A /* Info.plist */,
+				FR000000000000000000028A /* HomeBase.entitlements */,
+				CC000000000000000000003A /* Models */,
+				CC000000000000000000004A /* Data */,
+				CC000000000000000000005A /* Services */,
+				CC000000000000000000006A /* Views */,
+				CC00000000000000000000CA /* Resources */,
+			);
+			path = HomeBase;
+			sourceTree = "<group>";
+		};
+		CC000000000000000000003A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000002A /* Enums.swift */,
+				FR000000000000000000003A /* UserProfile.swift */,
+				FR000000000000000000004A /* TaskDefinition.swift */,
+				FR000000000000000000005A /* TaskCompletion.swift */,
+				FR000000000000000000006A /* HouseholdMember.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CC000000000000000000004A /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000007A /* TaskLibrary.swift */,
+				FR000000000000000000008A /* TaskFilter.swift */,
+				FR000000000000000000009A /* SeedData.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		CC000000000000000000005A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FR00000000000000000000AA /* SubscriptionStatus.swift */,
+				FR00000000000000000000BA /* SubscriptionService.swift */,
+				FR00000000000000000000CA /* TaskScheduler.swift */,
+				FR00000000000000000000DA /* NotificationService.swift */,
+				FR00000000000000000000EA /* CloudKitService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CC000000000000000000006A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CC000000000000000000007A /* Shared */,
+				CC000000000000000000008A /* Onboarding */,
+				CC000000000000000000009A /* Dashboard */,
+				CC00000000000000000000AA /* Tasks */,
+				CC00000000000000000000BA /* Settings */,
+				CC00000000000000000000DA /* Subscription */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CC000000000000000000007A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				FR00000000000000000000FA /* EmptyStateView.swift */,
+				FR000000000000000000010A /* SeasonBannerView.swift */,
+				FR000000000000000000011A /* MainTabView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CC000000000000000000008A /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000012A /* OnboardingContainerView.swift */,
+				FR000000000000000000013A /* HomeTypeStepView.swift */,
+				FR000000000000000000014A /* OwnershipStepView.swift */,
+				FR000000000000000000015A /* YardStepView.swift */,
+				FR000000000000000000016A /* PetsStepView.swift */,
+				FR000000000000000000017A /* FeaturesStepView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		CC000000000000000000009A /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000018A /* DashboardView.swift */,
+				FR000000000000000000019A /* TaskCardView.swift */,
+				FR00000000000000000001AA /* UpcomingTasksView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		CC00000000000000000000AA /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				FR00000000000000000001BA /* TaskListView.swift */,
+				FR00000000000000000001CA /* TaskDetailView.swift */,
+				FR00000000000000000001DA /* TaskHistoryView.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		CC00000000000000000000BA /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				FR00000000000000000001EA /* SettingsView.swift */,
+				FR00000000000000000001FA /* HomeProfileView.swift */,
+				FR000000000000000000020A /* FamilyShareView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CC00000000000000000000CA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000023A /* Assets.xcassets */,
+				FR000000000000000000024A /* Products.storekit */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CC00000000000000000000DA /* Subscription */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000021A /* PaywallView.swift */,
+				FR000000000000000000022A /* SubscriptionBadgeView.swift */,
+			);
+			path = Subscription;
+			sourceTree = "<group>";
+		};
+		CC00000000000000000000EA /* HomeBaseTests */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000025A /* TaskSchedulerTests.swift */,
+				FR000000000000000000026A /* TaskLibraryTests.swift */,
+			);
+			path = HomeBaseTests;
+			sourceTree = "<group>";
+		};
+		CC00000000000000000000FA /* root */ = {
+			isa = PBXGroup;
+			children = (
+				CC000000000000000000002A /* HomeBase */,
+				CC00000000000000000000EA /* HomeBaseTests */,
+				CC000000000000000000001A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD000000000000000000001A /* HomeBase */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = GG000000000000000000002A /* Build configuration list for PBXNativeTarget "HomeBase" */;
+			buildPhases = (
+				EE000000000000000000003A /* Sources */,
+				EE000000000000000000004A /* Resources */,
+				EE000000000000000000001A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HomeBase;
+			productName = HomeBase;
+			productReference = FR000000000000000000029A /* HomeBase.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DD000000000000000000002A /* HomeBaseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = GG000000000000000000003A /* Build configuration list for PBXNativeTarget "HomeBaseTests" */;
+			buildPhases = (
+				EE000000000000000000005A /* Sources */,
+				EE000000000000000000002A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				TD000000000000000000001A /* PBXTargetDependency */,
+			);
+			name = HomeBaseTests;
+			productName = HomeBaseTests;
+			productReference = FR00000000000000000002AA /* HomeBaseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A0000000000000000000001A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					DD000000000000000000001A = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					DD000000000000000000002A = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = DD000000000000000000001A;
+					};
+				};
+			};
+			buildConfigurationList = GG000000000000000000001A /* Build configuration list for PBXProject "HomeBase" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CC00000000000000000000FA /* root */;
+			productRefGroup = CC000000000000000000001A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD000000000000000000001A /* HomeBase */,
+				DD000000000000000000002A /* HomeBaseTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE000000000000000000004A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF000000000000000000023A /* Assets.xcassets in Resources */,
+				BF000000000000000000024A /* Products.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE000000000000000000003A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF000000000000000000001A /* HomeBaseApp.swift in Sources */,
+				BF000000000000000000002A /* Enums.swift in Sources */,
+				BF000000000000000000003A /* UserProfile.swift in Sources */,
+				BF000000000000000000004A /* TaskDefinition.swift in Sources */,
+				BF000000000000000000005A /* TaskCompletion.swift in Sources */,
+				BF000000000000000000006A /* HouseholdMember.swift in Sources */,
+				BF000000000000000000007A /* TaskLibrary.swift in Sources */,
+				BF000000000000000000008A /* TaskFilter.swift in Sources */,
+				BF000000000000000000009A /* SeedData.swift in Sources */,
+				BF00000000000000000000AA /* SubscriptionStatus.swift in Sources */,
+				BF00000000000000000000BA /* SubscriptionService.swift in Sources */,
+				BF00000000000000000000CA /* TaskScheduler.swift in Sources */,
+				BF00000000000000000000DA /* NotificationService.swift in Sources */,
+				BF00000000000000000000EA /* CloudKitService.swift in Sources */,
+				BF00000000000000000000FA /* EmptyStateView.swift in Sources */,
+				BF000000000000000000010A /* SeasonBannerView.swift in Sources */,
+				BF000000000000000000011A /* MainTabView.swift in Sources */,
+				BF000000000000000000012A /* OnboardingContainerView.swift in Sources */,
+				BF000000000000000000013A /* HomeTypeStepView.swift in Sources */,
+				BF000000000000000000014A /* OwnershipStepView.swift in Sources */,
+				BF000000000000000000015A /* YardStepView.swift in Sources */,
+				BF000000000000000000016A /* PetsStepView.swift in Sources */,
+				BF000000000000000000017A /* FeaturesStepView.swift in Sources */,
+				BF000000000000000000018A /* DashboardView.swift in Sources */,
+				BF000000000000000000019A /* TaskCardView.swift in Sources */,
+				BF00000000000000000001AA /* UpcomingTasksView.swift in Sources */,
+				BF00000000000000000001BA /* TaskListView.swift in Sources */,
+				BF00000000000000000001CA /* TaskDetailView.swift in Sources */,
+				BF00000000000000000001DA /* TaskHistoryView.swift in Sources */,
+				BF00000000000000000001EA /* SettingsView.swift in Sources */,
+				BF00000000000000000001FA /* HomeProfileView.swift in Sources */,
+				BF000000000000000000020A /* FamilyShareView.swift in Sources */,
+				BF000000000000000000021A /* PaywallView.swift in Sources */,
+				BF000000000000000000022A /* SubscriptionBadgeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE000000000000000000005A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF000000000000000000025A /* TaskSchedulerTests.swift in Sources */,
+				BF000000000000000000026A /* TaskLibraryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		TD000000000000000000001A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DD000000000000000000001A /* HomeBase */;
+			targetProxy = CP000000000000000000001A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		CP000000000000000000001A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A0000000000000000000001A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD000000000000000000001A;
+			remoteInfo = HomeBase;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+		FF000000000000000000001A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FF000000000000000000002A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FF000000000000000000003A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HomeBase/HomeBase.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HomeBase/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.homebase.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FF000000000000000000004A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HomeBase/HomeBase.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HomeBase/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.homebase.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FF000000000000000000005A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.homebase.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HomeBase.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HomeBase";
+			};
+			name = Debug;
+		};
+		FF000000000000000000006A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.homebase.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HomeBase.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HomeBase";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		GG000000000000000000001A /* Build configuration list for PBXProject "HomeBase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF000000000000000000001A /* Debug */,
+				FF000000000000000000002A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		GG000000000000000000002A /* Build configuration list for PBXNativeTarget "HomeBase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF000000000000000000003A /* Debug */,
+				FF000000000000000000004A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		GG000000000000000000003A /* Build configuration list for PBXNativeTarget "HomeBaseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF000000000000000000005A /* Debug */,
+				FF000000000000000000006A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = A0000000000000000000001A /* Project object */;
+}

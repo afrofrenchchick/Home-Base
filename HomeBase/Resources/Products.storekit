@@ -1,0 +1,67 @@
+{
+  "identifier" : "6F5C9B8A-1234-4567-ABCD-EF0123456789",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "A1B2C3D4-5678-9012-EFAB-CDEF01234567",
+      "localizations" : [],
+      "name" : "HomeBase Premium",
+      "performancePriceTier" : 0,
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "2.99",
+          "familySharable" : false,
+          "groupNumber" : 1,
+          "internalID" : "BBBBBBBB-BBBB-BBBB-BBBB-BBBBBBBBBBBB",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Access all home maintenance tasks, reminders, and seasonal checklists.",
+              "displayName" : "HomeBase Single",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.homebase.app.single",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Single User Monthly",
+          "subscriptionGroupID" : "A1B2C3D4-5678-9012-EFAB-CDEF01234567",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "4.99",
+          "familySharable" : true,
+          "groupNumber" : 2,
+          "internalID" : "CCCCCCCC-CCCC-CCCC-CCCC-CCCCCCCCCCCC",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Share HomeBase with up to 6 family members.",
+              "displayName" : "HomeBase Family",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.homebase.app.family",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Family Monthly",
+          "subscriptionGroupID" : "A1B2C3D4-5678-9012-EFAB-CDEF01234567",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
